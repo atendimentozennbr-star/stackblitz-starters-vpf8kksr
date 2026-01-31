@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <title>Dashboard</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+
+  <body>
+    <main class="auth-shell">
+      <section class="auth-card">
+        <header class="auth-header">
+          <div class="brand">Ticto</div>
+          <button class="btn" id="logoutBtn" style="width:auto;padding:10px 12px;border-radius:999px;">
+            Sair
+          </button>
+        </header>
+
+        <h1>Você entrou ✅</h1>
+        <p class="subtitle" id="welcomeText">Carregando...</p>
+
+        <div style="margin-top:14px; display:grid; gap:10px;">
+          <div style="border:1px solid var(--line); border-radius:12px; padding:12px;">
+            <div style="font-weight:800;">Seu email</div>
+            <div id="emailText" style="color:var(--muted); margin-top:6px;"></div>
+          </div>
+
+          <a class="btn" href="./index.html" style="text-align:center;">Voltar pro login</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

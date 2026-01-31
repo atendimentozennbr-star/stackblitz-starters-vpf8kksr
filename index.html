@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <title>Entrar</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./script.js"></script>
+  </head>
+
+  <body>
+    <main class="auth-shell">
+      <section class="auth-card" id="authCard">
+        <header class="auth-header">
+          <div class="brand">Ticto</div>
+
+          <div class="lang">
+            <select aria-label="Selecione um idioma">
+              <option>Português</option>
+              <option>English</option>
+              <option>Español</option>
+            </select>
+          </div>
+        </header>
+
+        <nav class="tabs" role="tablist" aria-label="Autenticação">
+          <button class="tab is-active" data-view="login" type="button" role="tab" aria-selected="true">
+            Entrar
+          </button>
+          <button class="tab" data-view="register" type="button" role="tab" aria-selected="false">
+            Criar conta
+          </button>
+        </nav>
+
+        <div class="views">
+          <!-- LOGIN -->
+          <form class="view is-active" id="loginView" data-view="login" autocomplete="on">
+            <h1>Acesse sua conta</h1>
+            <p class="subtitle">Preencha seus dados para entrar na plataforma.</p>
+
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="seuemail@exemplo.com" required />
+            </label>
+
+            <label class="field">
+              <span>Senha</span>
+              <div class="pw">
+                <input type="password" name="password" placeholder="••••••••" minlength="6" required />
+                <button type="button" class="pw-btn" data-toggle="password">👁</button>
+              </div>
+            </label>
+
+            <button class="btn" type="submit">
+              <span class="btn-text">Entrar</span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+
+            <div class="links-row">
+              <a href="#" data-action="forgot">Esqueceu sua senha?</a>
+              <a href="#" data-action="go-register">Criar uma nova conta</a>
+            </div>
+          </form>
+
+          <!-- REGISTER -->
+          <form class="view" id="registerView" data-view="register" autocomplete="on">
+            <h1>Criar conta</h1>
+            <p class="subtitle">Crie uma conta para acessar a plataforma.</p>
+
+            <label class="field">
+              <span>Nome</span>
+              <input type="text" name="name" placeholder="Seu nome" minlength="2" required />
+            </label>
+
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="seuemail@exemplo.com" required />
+            </label>
+
+            <label class="field">
+              <span>Senha</span>
+              <div class="pw">
+                <input type="password" name="password" placeholder="mín. 6 caracteres" minlength="6" required />
+                <button type="button" class="pw-btn" data-toggle="password">👁</button>
+              </div>
+            </label>
+
+            <label class="field">
+              <span>Confirmar senha</span>
+              <div class="pw">
+                <input type="password" name="confirm" placeholder="repita a senha" minlength="6" required />
+                <button type="button" class="pw-btn" data-toggle="confirm">👁</button>
+              </div>
+            </label>
+
+            <button class="btn" type="submit">
+              <span class="btn-text">Criar conta</span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+
+            <div class="links-row">
+              <a href="#" data-action="go-login">Já tem conta? Entrar</a>
+              <a href="#" data-action="go-login">Voltar</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </section>
+    </main>
+  </body>
+</html>
+
